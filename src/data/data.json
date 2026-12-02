@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-01",
+  "fetchedAt": "2026-12-02",
   "sources": {
     "oni": true,
     "sstoi": true,
@@ -9,7 +9,7 @@
   "oni": {
     "latest": {
       "season": "ASO 2026",
-      "anomaly": 2.46
+      "anomaly": 2.51
     },
     "history": [
       {
@@ -58,7 +58,7 @@
       },
       {
         "season": "ASO 2026",
-        "anomaly": 2.46
+        "anomaly": 2.51
       }
     ]
   },
