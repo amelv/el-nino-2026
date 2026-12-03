@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-02",
+  "fetchedAt": "2026-12-03",
   "sources": {
     "oni": true,
     "sstoi": true,
@@ -64,11 +64,11 @@
   },
   "indices": {
     "monthly": {
-      "month": "2026-10",
-      "nino12": 5.25,
-      "nino3": 4.16,
-      "nino4": 1.2,
-      "nino34": 3.25
+      "month": "2026-11",
+      "nino12": 5.68,
+      "nino3": 4.41,
+      "nino4": 1.36,
+      "nino34": 3.2
     }
   },
   "status": {
