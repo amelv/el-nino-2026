@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-10",
+  "fetchedAt": "2026-12-11",
   "sources": {
     "oni": true,
     "sstoi": true,
@@ -73,9 +73,9 @@
   },
   "status": {
     "label": "El Ni\u00f1o Advisory",
-    "synopsis": "El Ni\u00f1o continues to strengthen, with a strong-to-very strong El Ni\u00f1o likely through January-March 2027 (remaining greater than a 79% chance).",
-    "issued": "12 November 2026",
-    "next": "10 December 2026"
+    "synopsis": "A strong-to-very strong El Ni\u00f1o is likely through January-March 2027 (remaining greater than an 81% chance), before weakening through the Northern Hemisphere spring.",
+    "issued": "10 December 2026",
+    "next": "14 January 2027"
   },
   "forecast": {},
   "errors": []
